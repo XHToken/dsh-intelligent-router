@@ -103,6 +103,8 @@ cp cordis.patch.yml compatibility.json ~/.dsh/profiles/web/node_modules/dsh-llm-
 
 Use a specific group with provider `group/<groupId>`.
 
+Follow the [first-request walkthrough](docs/quickstart.md) to verify the plugin, the chosen provider and the saved route.
+
 ## Configuration Reference
 
 Persisted by the Settings UI into the profile's `cordis.patch.yml` (`id: llm-router`). A minimal example:
