@@ -105,6 +105,12 @@ Use a specific group with provider `group/<groupId>`.
 
 Follow the [first-request walkthrough](docs/quickstart.md) to verify the plugin, the chosen provider and the saved route.
 
+### Where to use it
+
+- **Route local requests and test failover.** Add a working local Spark model as the first member in an `order` group and a second working provider after it. Send a test request, then check which member handled it in **LLM Router**. The [failover walkthrough](.agents/skills/dsh-router-examples/examples/05-failover/) shows how to exercise the backup on a test profile.
+- **Run a SkillHub skill in a routed DSH chat.** Install the skill into the same DSH profile, then choose **AUTO – Intelligent Router** in a new chat. The router settings confirm model routing, and the chat trace confirms skill invocation.
+- **Use the same model service in an Astron Agent workflow.** Register its reachable OpenAI-compatible endpoint in Astron Agent and select the model on an LLM node. [Follow the setup paths](docs/quickstart.md#skillhub-and-astron-agent).
+
 ## Configuration Reference
 
 Persisted by the Settings UI into the profile's `cordis.patch.yml` (`id: llm-router`). A minimal example:
