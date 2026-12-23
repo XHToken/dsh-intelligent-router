@@ -163,6 +163,7 @@ See [cordis.patch.yml.example](cordis.patch.yml.example) for the full annotated 
 ## Documentation
 
 - [Routing Strategies & Rule Engine](docs/routing-strategies.md)
+- [Trace a route and diagnose fallback](docs/trace-a-route.md)
 - [Magpie Integration Design](docs/magpie-integration.md)
 - [Settings UI Design](docs/sample-settings-ui.md)
 - [DeepSeek Harness Architecture Analysis](docs/deepseek-harness-analysis.md)
